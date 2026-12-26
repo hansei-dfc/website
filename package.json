@@ -5,7 +5,9 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
   },
   "repository": {
     "type": "git",
@@ -18,14 +20,18 @@
   },
   "homepage": "https://github.com/shuding/nextra-docs-template#readme",
   "dependencies": {
-    "next": "^13.0.6",
-    "nextra": "latest",
-    "nextra-theme-docs": "latest",
+    "next": "13.0.6",
+    "nextra": "2.2.14",
+    "nextra-theme-docs": "2.2.14",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },
   "devDependencies": {
+    "@storybook/react-vite": "^11.1.0",
     "@types/node": "18.11.10",
-    "typescript": "^4.9.3"
+    "@vitejs/plugin-react": "^4.3.4",
+    "storybook": "^11.1.0",
+    "typescript": "^4.9.3",
+    "vite": "^7.3.1"
   }
 }
